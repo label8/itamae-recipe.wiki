@@ -29,7 +29,7 @@
 15. `$ git clone https://github.com/label8/recipes.git/ .`
 16. `$ bundle install --path vendor/bundle`
 
-**■ itamae command in front server**  
+**■ itamae command in deploy server**  
 
 _rbenv recipe_  
 `$ bundle exec itamae ssh -h 192.168.xx.xx -i /home/vagrant/.ssh/id_rsa_web1 -y nodes/rbenv.yml -l debug recipes/rbenv_recipe.rb`
