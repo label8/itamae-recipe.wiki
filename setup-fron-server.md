@@ -25,7 +25,7 @@
 11. `# rbenv global 2.3.1`
 12. `# gem install bundler --no-ri --no-rdoc`
 13. `# mkdir -p /var/deploy`
-14. `# chown -R vagrant:vagrant /var/deploy
+14. `# chown -R vagrant:vagrant /var/deploy`
 15. `$ cd /var/deploy`
 16. `$ git clone https://github.com/label8/recipes.git/ .`
 17. `$ bundle install --path vendor/bundle`
