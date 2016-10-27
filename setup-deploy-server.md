@@ -9,7 +9,7 @@
 
 **■ install rbenv in deploy**  
 
-1. `$ sudo apt-get install zlib1g-dev libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libpq-dev libxml2-dev libxslt1-dev libcurl4-openssl-dev libffi-dev`
+1. `$ sudo apt-get install zlibig-dev libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libpq-dev libxml2-dev libxslt1-dev libcurl4-openssl-dev libffi-dev`
 2. `$ sudo -s`
 3. `# cd /usr/local`
 4. `# git clone https://github.com/sstephenson/rbenv.git rbenv`
